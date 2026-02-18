@@ -1,1 +1,1 @@
-export type ActiveView = 'START' | 'NEW' | 'DISPLAY'
+export type ActiveView = "START" | "NEW" | "DISPLAY"

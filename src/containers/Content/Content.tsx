@@ -13,11 +13,11 @@ type ContentProps = {
 
 export function Content({ currentView, setCurrentImagePath, setCurrentView, currentImagePath }: ContentProps) {
     switch (currentView) {
-        case 'START':
+        case "START":
             return <Start />
-        case 'NEW':
+        case "NEW":
             return <New setCurrentView={setCurrentView} setImagePath={setCurrentImagePath} />
-        case 'DISPLAY':
+        case "DISPLAY":
             return <Draw imagePath={currentImagePath} />
     }
 }

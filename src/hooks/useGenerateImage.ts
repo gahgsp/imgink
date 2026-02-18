@@ -52,7 +52,7 @@ export function useGenerateImage(path: string | null) {
                         const darkG = Math.floor(g * darkFactor)
                         const darkB = Math.floor(b * darkFactor)
 
-                        const hex = "#" + ((darkR << 16) + (darkG << 8) + darkB).toString(16).padStart(6, '0')
+                        const hex = "#" + ((darkR << 16) + (darkG << 8) + darkB).toString(16).padStart(6, "0")
 
                         row.push({
                             char: ASCII_CHARS[charIndex]!,
@@ -66,7 +66,7 @@ export function useGenerateImage(path: string | null) {
                 setImage(rows)
 
             } catch (err) {
-                setError(err instanceof Error ? err : new Error('An error happened while loading the image. Please, try again.'))
+                setError(err instanceof Error ? err : new Error("An error happened while loading the image. Please, try again."))
             } finally {
                 setIsLoading(true)
             }
